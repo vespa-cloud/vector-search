@@ -1,6 +1,6 @@
 # Copyright Yahoo. Licensed under the terms of the Apache 2.0 license. See LICENSE in the project root.
 #
-# See https://cloud.vespa.ai/en/automated-deployments for details.
+# See https://docs.vespa.ai/en/operations/automated-deployments.html for details.
 
 name: Deploy vector-search to Vespa Cloud
 on:
@@ -11,7 +11,7 @@ on:
   #   5:40 UTC daily 
   #   - cron: '40 5 * * *'
 
-# See https://cloud.vespa.ai/en/security/guide#application-key for how to generate a control-plane key:
+# See https://docs.vespa.ai/en/security/guide.html for how to generate a control-plane key:
 #
 #   vespa auth api-key -a vespa-team.vector-search.default
 #
